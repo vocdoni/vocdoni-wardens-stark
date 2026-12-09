@@ -1,3 +1,8 @@
+> **This repository has moved.** Its code and full history now live in
+> [vocdoni/vocdoni-wardens](https://github.com/vocdoni/vocdoni-wardens), one workspace with the
+> crates renamed `wardens-ballot`, `wardens-circuit`, `wardens-complaint`, `wardens-verified`,
+> `wardens-e2e-verified` and `wardens-wasm`. This repository is archived and no longer updated.
+
 # vocdoni-wardens-stark
 
 A zero-knowledge STARK for one ballot of vocdoni-wardens, the lattice-committed Shamir voting protocol. The
